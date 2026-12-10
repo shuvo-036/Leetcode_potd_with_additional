@@ -126,6 +126,7 @@
 ## Database
 |  |
 | ------- |
+| [0197-rising-temperature](https://github.com/shuvo-036/Leetcode_potd_with_additional/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/shuvo-036/Leetcode_potd_with_additional/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/shuvo-036/Leetcode_potd_with_additional/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/shuvo-036/Leetcode_potd_with_additional/tree/master/1148-article-views-i) |
